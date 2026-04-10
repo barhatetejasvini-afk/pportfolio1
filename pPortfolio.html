@@ -1,0 +1,265 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tejaswini Portfolio</title>
+
+<style>
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #0a0118;
+  color: #e2e8f0;
+}
+
+/* HEADER */
+header {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(135deg, #6d28d9, #a855f7);
+  color: white;
+  box-shadow: 0 0 30px #a855f7;
+}
+
+header h1 {
+  font-size: 3rem;
+  text-shadow: 0 0 10px #fff;
+}
+
+.btn {
+  padding: 12px 25px;
+  background: #a855f7;
+  color: white;
+  text-decoration: none;
+  border-radius: 30px;
+  margin-top: 15px;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #fff;
+  color: #6d28d9;
+  box-shadow: 0 0 15px #a855f7;
+}
+
+/* NAV */
+nav {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  background: #14052c;
+  padding: 15px;
+  position: sticky;
+  top: 0;
+}
+
+nav a {
+  color: #c4b5fd;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #fff;
+  text-shadow: 0 0 10px #a855f7;
+}
+
+/* SECTION */
+section {
+  padding: 70px 20px;
+  text-align: center;
+  animation: fadeIn 1s ease-in;
+}
+
+h2 {
+  color: #a855f7;
+  margin-bottom: 20px;
+}
+
+/* CARDS */
+.card-container {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+  background: #14052c;
+  padding: 20px;
+  border-radius: 12px;
+  transition: 0.4s;
+  box-shadow: 0 0 10px #6d28d9;
+}
+
+.card:hover {
+  transform: translateY(-10px) scale(1.1);
+  background: #a855f7;
+  color: black;
+  box-shadow: 0 0 25px #a855f7;
+}
+
+/* PROJECT */
+.project-card {
+  background: #14052c;
+  padding: 25px;
+  border-radius: 12px;
+  max-width: 320px;
+  margin: auto;
+  transition: 0.4s;
+  cursor: pointer;
+  box-shadow: 0 0 10px #6d28d9;
+}
+
+/* CLICK + HOVER EFFECT */
+.project-card:hover {
+  transform: scale(1.08);
+  background: #a855f7;
+  color: black;
+  box-shadow: 0 0 30px #a855f7;
+}
+
+.project-card:active {
+  transform: scale(0.95);
+}
+
+/* TIMELINE */
+.timeline-item {
+  background: #14052c;
+  margin: 10px auto;
+  padding: 15px;
+  border-radius: 10px;
+  max-width: 400px;
+  transition: 0.3s;
+}
+
+.timeline-item:hover {
+  background: #6d28d9;
+  box-shadow: 0 0 20px #a855f7;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 20px;
+  background: #020617;
+}
+
+/* ANIMATION */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* MOBILE */
+@media(max-width:768px){
+  header h1 {
+    font-size: 2rem;
+  }
+}
+</style>
+
+</head>
+<body>
+
+<header>
+  <h1>Tejaswini Barhate</h1>
+  <p id="typing"></p>
+  <a href="#contact" class="btn">Hire Me</a>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#skills">Skills</a>
+  <a href="#education">Education</a>
+  <a href="#projects">Projects</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+  <h2>About Me</h2>
+  <p>
+    I am a passionate MCA student who loves creating modern web applications using Java and Web Technologies.
+  </p>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="card-container">
+    <div class="card">Java</div>
+    <div class="card">HTML</div>
+    <div class="card">CSS</div>
+    <div class="card">JavaScript</div>
+    <div class="card">SQL</div>
+    <div class="card">DBMS</div>
+  </div>
+</section>
+
+<section id="education">
+  <h2>Education</h2>
+  <div class="timeline-item">MCA (Pursuing)</div>
+  <div class="timeline-item">BSC IT - 80%</div>
+  <div class="timeline-item">HSC - 75%</div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="project-card">
+    <h3>Online Quiz Application</h3>
+    <p>Built using HTML, CSS, JavaScript and SQL.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>📞 9322040490</p>
+  <p>📧 barhatetejasvini@gmail.com</p>
+</section>
+
+<footer>
+  <p>© 2026 Tejaswini Barhate</p>
+</footer>
+
+<script>
+// Typing effect
+const text = ["Software Developer", "Web Developer", "Java Programmer"];
+let i = 0, j = 0;
+
+function typing(){
+  if(i < text.length){
+    if(j < text[i].length){
+      document.getElementById("typing").innerHTML += text[i][j];
+      j++;
+      setTimeout(typing, 100);
+    } else {
+      document.getElementById("typing").innerHTML = "";
+      j = 0;
+      i++;
+      setTimeout(typing, 500);
+    }
+  } else {
+    i = 0;
+    typing();
+  }
+}
+
+typing();
+</script>
+
+</body>
+</html>
